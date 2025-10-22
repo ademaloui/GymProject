@@ -28,7 +28,7 @@ class Coach(db.Model):
 
 class Planning(db.Model):
     __tablename__ = "planning"
-    id = db.Column(db.Integer, primary_key=True)
+    id = db.Column(db.Integer, primary_key=True, autoincrement=True)  # 🔹 Ajout autoincrement
     date = db.Column(db.DateTime, nullable=False)
     session = db.Column(db.String(50), nullable=False)
     coach_id = db.Column(db.Integer, db.ForeignKey('coachs.id'), nullable=False)
